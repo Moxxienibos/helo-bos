@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Aplikasi Keren</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(rgba(20,20,30,0.6), rgba(10,10,15,0.9)), url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .container {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .apps {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .app {
+      width: 100px;
+      height: 100px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.3s;
+      flex-direction: column;
+    }
+
+    .app:hover {
+      background: rgba(255,255,255,0.3);
+      transform: scale(1.1);
+    }
+
+    .app img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .app span {
+      margin-top: 8px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚀 Aplikasi Favorit</h1>
+
+    <div class="apps">
+
+      <!-- Mobile Legends -->
+      <div class="app" onclick="openML()">
+        <img src="https://upload.wikimedia.org/wikipedia/en/6/6d/Mobile_Legends_Bang_Bang_logo.png">
+        <span>MLBB</span>
+      </div>
+
+      <!-- Instagram -->
+      <div class="app" onclick="openIG()">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+        <span>Instagram</span>
+      </div>
+
+      <!-- WhatsApp -->
+      <div class="app" onclick="openWA()">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+        <span>WhatsApp</span>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function openML() {
+      // coba buka aplikasi, fallback ke Play Store
+      window.location.href = "https://play.google.com/store/apps/details?id=com.mobile.legends";
+    }
+
+    function openIG() {
+      window.location.href = "https://instagram.com/ZIDDMANUEL_";
+    }
+
+    function openWA() {
+      window.location.href = "https://wa.me/6285813212826";
+    }
+  </script>
+
+</body>
+</html>
